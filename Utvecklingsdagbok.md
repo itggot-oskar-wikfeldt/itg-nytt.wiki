@@ -11,3 +11,18 @@
 
 ### Vad är nästa delmål?
 - Jag ska se till att lösa klart det ovan och ska få upp strukturen på sidan.
+
+2017-05-08
+
+### Vad du ändrat/lagt till
+
+- Artiklar
+- Gjort en bild
+- Fixat mer med nav-baren (t.ex när man skrollar ned)
+
+### Vad stötte du på för problem/utmaningar?
+
+- Jag ville att nav-baren skulle ha en max width men att den skulle ha färg utanför denna width. Jag behövde då göra en wrapper.
+
+### Vad är nästa delmål?
+- Jag ska lösa nav länkarna och drop-downen till nyheter-knappen
