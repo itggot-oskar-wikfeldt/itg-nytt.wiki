@@ -12,6 +12,7 @@
 ### Vad är nästa delmål?
 - Jag ska se till att lösa klart det ovan och ska få upp strukturen på sidan.
 
+***
 
 2017-05-08
 
@@ -28,6 +29,7 @@
 ### Vad är nästa delmål?
 - Jag ska lösa nav länkarna och drop-downen till nyheter-knappen
 
+***
 
 2017-05-19
 
