@@ -12,6 +12,7 @@
 ### Vad är nästa delmål?
 - Jag ska se till att lösa klart det ovan och ska få upp strukturen på sidan.
 
+
 2017-05-08
 
 ### Vad du ändrat/lagt till
@@ -26,3 +27,17 @@
 
 ### Vad är nästa delmål?
 - Jag ska lösa nav länkarna och drop-downen till nyheter-knappen
+
+
+2017-05-19
+
+### Vad du ändrat/lagt till
+
+- Nyheter-dropdown som fungerar på alla plattformar
+
+### Vad stötte du på för problem/utmaningar?
+
+- Det var svårt att använda samma element i html och samtidigt skapa olika funktionalitet i css:en beroende på plattform.
+
+### Vad är nästa delmål?
+- Jag ska fixa de andra sidorna som inte är hem-sidan.
