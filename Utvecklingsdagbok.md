@@ -43,3 +43,18 @@
 
 ### Vad är nästa delmål?
 - Jag ska fixa de andra sidorna som inte är hem-sidan.
+
+***
+
+## 2017-05-22
+
+### Vad du ändrat/lagt till
+
+- Jag har gjort sök-funktionen visuellt fungerande (den är klar)
+
+### Vad stötte du på för problem/utmaningar?
+
+- Jag ville göra de andra sidorna som inte är hem-sidan men jag vill först göra klart grunden för alla sidor. jag kunde inte göra andra sidor eftersom sök-funktionen inte var klar men nu är den det
+
+### Vad är nästa delmål?
+- Jag ska fixa de andra sidorna som inte är hem-sidan.
