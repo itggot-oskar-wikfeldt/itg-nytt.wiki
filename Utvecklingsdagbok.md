@@ -58,3 +58,19 @@
 
 ### Vad är nästa delmål?
 - Jag ska fixa de andra sidorna som inte är hem-sidan.
+
+***
+
+## 2017-05-29
+
+### Vad du ändrat/lagt till
+
+- Har ändrat på bilden (lagt till en reporter)
+- Lagt till caféet sidan
+
+### Vad stötte du på för problem/utmaningar?
+
+- Det mörka elementet som kommer när man öppnar hambugermenyn på mobil-varianten var inte positionerad rätt. Jag löste detta genom att tvinga den rätt (satte top och left till 0)
+
+### Vad är nästa delmål?
+- Jag ska fortsätta att jobba på de andra sidorna
