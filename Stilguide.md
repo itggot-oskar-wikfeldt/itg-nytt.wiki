@@ -8,3 +8,8 @@ Typsnittet som används är "Bitter".
 16px, regular
 
 ![example](http://i.imgur.com/JNvWBFj.png)
+
+## Artiklar
+Artiklar ska ha en stor bild eller ett kollage med bilder med bildförhållandet 2:1. Under bilden så ska det finnas en rubrik och en underrubrik.
+
+När man klickar in på en artikel så ska det alltid finnas en rubrik, text och åtminstone en bild.
