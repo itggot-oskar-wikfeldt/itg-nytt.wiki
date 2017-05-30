@@ -14,6 +14,7 @@ Artiklar ska ha en stor bild eller ett kollage med bilder med bildförhållandet
 
 När man klickar in på en artikel så ska det alltid finnas en rubrik, text och åtminstone en bild.
 
-![example](http://i.imgur.com/kczUhsv.jpg)
+![example](http://i.imgur.com/kczUhsv.jpg)![example](http://i.imgur.com/NPxcSqh.png)
+
 
 
