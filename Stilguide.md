@@ -6,3 +6,4 @@ Typsnittet som används är "Bitter".
 20px, regular
 ### Vanlig text
 16px, regular
+![example](http://i.imgur.com/JNvWBFj.png)
