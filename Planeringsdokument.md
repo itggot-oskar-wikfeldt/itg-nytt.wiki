@@ -6,4 +6,4 @@ En sida där man kan få nyheter om itg.
 
 - iPad - Landscape - 2048x1536 pixlar, 1024x768 display-pixlar
 
-- Desktop (> 1024 px)
+- Desktop (> 1024 display-pixlar)
