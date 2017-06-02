@@ -1,3 +1,7 @@
+## Färger
+Sidan är i huvudsak ljus med få färger. Bakgrunden på majoriteten av elementen är vit eller ljusgrå och texten är svart för att få bra kontrast. Headern samt speciella element, som dropdown-menyer och sök-menyn har en mörkgrå färg, #646464.
+Bakgrunden på hemsidan är #f7f7f7 och nav-baren är helt vit.
+
 ## Typsnitt
 Typsnittet som används är "Bitter".
 ### Rubriker
@@ -21,5 +25,6 @@ Knappar i navbaren är svarta med opaciteten 30%. Knappen med sidan som man är 
 
 ![example](http://i.imgur.com/Wq6Mtpg.png)
 
-
-
+## Skuggor
+Element som är ovanför andra element ska för det mesta ha skuggor. Detta gör att man enklare kan urskilja de olika elementen. Skuggan ska vara: box-shadow: 0px 0px 5px rgba(0,0,0,0.5);.
+![example](http://i.imgur.com/77grB5q.png)
