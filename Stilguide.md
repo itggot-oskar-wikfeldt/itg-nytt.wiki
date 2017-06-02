@@ -25,6 +25,11 @@ Knappar i navbaren är svarta med opaciteten 30%. Knappen med sidan som man är 
 
 ![example](http://i.imgur.com/Wq6Mtpg.png)
 
+Drop-down-menyer har den mörkgrå färgen (#646464), med en pil som visar var den kommer ifrån.
+
 ## Skuggor
 Element som är ovanför andra element ska för det mesta ha skuggor. Detta gör att man enklare kan urskilja de olika elementen. Skuggan ska vara: box-shadow: 0px 0px 5px rgba(0,0,0,0.5);.
 ![example](http://i.imgur.com/77grB5q.png)
+
+## Ikoner
+Ikoner som används är de från Google. https://material.io/icons/
