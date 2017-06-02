@@ -74,3 +74,17 @@
 
 ### Vad är nästa delmål?
 - Jag ska fortsätta att jobba på de andra sidorna
+
+## 2017-06-02
+
+### Vad du ändrat/lagt till
+
+- Har gjort klart café-sidan och bakelse-artikeln
+- Validerat koden med webstorm
+- Ändrat från Googles icon font till css-sprites
+- Spelat in film
+
+### Vad stötte du på för problem/utmaningar?
+
+### Vad är nästa delmål?
+- Jag ska lämna in och göra självbedömning
