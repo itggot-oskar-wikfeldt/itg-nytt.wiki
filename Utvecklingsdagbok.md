@@ -75,6 +75,8 @@
 ### Vad är nästa delmål?
 - Jag ska fortsätta att jobba på de andra sidorna
 
+***
+
 ## 2017-06-02
 
 ### Vad du ändrat/lagt till
